@@ -71,6 +71,7 @@ public class ZeroKataGame{
             }
             count++;
             
+            if(count==9){ break;}
             System.out.print("PLAYER 2 enter index : ");
             int ind_P2 = sc.nextInt();
             changedGrid(grid, ind_P2, symbol_p2);
